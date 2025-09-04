@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Security Audit Toolkit
-Author: [Your Name]
+Author: [UnnamedSpell]
 Purpose: Analyze website security headers and check password strength
 """
 
